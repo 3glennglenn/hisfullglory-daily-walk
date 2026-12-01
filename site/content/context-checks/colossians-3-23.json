@@ -1,0 +1,146 @@
+{
+  "slug": "colossians-3-23",
+  "review": "ai-unreviewed",
+  "drafted": "ai",
+  "model": "Claude Sonnet 5.5",
+  "written": "2026-12-01",
+  "verse": {
+    "book": "colossians",
+    "chapter": 3,
+    "start": 23,
+    "end": 23
+  },
+  "hook": "You know the verse about working heartily for the Lord. But did you know it was first read in a church that included slaves, in a town that is gone?",
+  "story": "Picture a small house in Colossae, a town in the Lycus Valley that had once been known for its dark red wool. By the time this letter arrived, its best days were behind it. A rival city, Laodicea, had grown up nearby, and Colossae had been shaken by earthquakes.\n\nThe church there met in homes, and the letter was read aloud to everyone in the room. That included the people of the household who did the work: the servants. The WEB uses that word, and the word means slaves. Slavery was the main form of labor in the Roman world, and the people held in it were property. Some were educated and trusted. Others had no legal protection at all.\n\nThen the reader came to a line addressed to them. “Servants, obey in all things those who are your masters according to the flesh, not just when they are looking, as men pleasers, but in singleness of heart, fearing God.” And right after it: “And whatever you do, work heartily, as for the Lord and not for men”.\n\nThe letter says the Lord counts that work as service to him. The verse is often hung on office walls today. It was first spoken to people who had no say over where they worked, and it did not wait for them to be free before it called their work worth doing.",
+  "storyStatus": "history",
+  "sources": [
+    {
+      "title": "Colossians and Work (Theology of Work Project)",
+      "url": "https://www.theologyofwork.org/new-testament/colossians-philemon"
+    },
+    {
+      "title": "Ignatius, Letter to the Ephesians (New Advent)",
+      "url": "https://www.newadvent.org/fathers/0104.htm"
+    },
+    {
+      "title": "Seneca, Moral letters to Lucilius, Letter 47, tr. Gummere (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_47"
+    },
+    {
+      "title": "Onesimus (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Onesimus"
+    },
+    {
+      "title": "Colossae (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colossae"
+    }
+  ],
+  "voices": [
+    {
+      "id": "ignatius",
+      "name": "Ignatius of Antioch",
+      "about": "bishop of Antioch, writing to Ephesus on his way to Rome, about its bishop Onesimus",
+      "words": "a man of inexpressible love",
+      "source": {
+        "title": "Ignatius, Letter to the Ephesians (New Advent)",
+        "url": "https://www.newadvent.org/fathers/0104.htm"
+      }
+    },
+    {
+      "id": "seneca",
+      "name": "Seneca",
+      "about": "Roman Stoic writer, in his forty-seventh letter to Lucilius, translated by Richard Mott Gummere",
+      "words": "Nay, rather they are men.",
+      "source": {
+        "title": "Seneca, Moral letters to Lucilius, Letter 47, tr. Gummere (Wikisource)",
+        "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_47"
+      }
+    }
+  ],
+  "moment": "The letter comes from Paul, who writes that he is in chains. He sends it with Tychicus, “the beloved brother, faithful servant, and fellow bondservant in the Lord”, and with someone named Onesimus, “the faithful and beloved brother, who is one of you.” That detail matters. Onesimus was a slave of Philemon, a Christian in Colossae. He had left, met Paul, and become a believer. Paul wrote a second, much shorter letter for him, to Philemon.\n\nSo when the church in Colossae heard this passage, one of the men who brought it was standing in the room. The letter calls him one of them.",
+  "around": "The words come in the middle of a list of household duties. Wives, husbands, children and fathers are each addressed in turn, and then servants and masters. The verse follows the instruction to servants and gives its reason: “knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ.”\n\nThe next verse goes the other way. “Masters, give to your servants that which is just and equal, knowing that you also have a Master in heaven.” The same letter that tells servants to work from the heart tells their masters that they too answer to someone. Earlier in the chapter, Paul says that in Christ there can be no “bondservant, or free person”, because “Christ is all, and in all.”",
+  "after": "Paul’s short letter to Philemon shows what this looked like in one household. Paul says he could command, but he appeals “for love’s sake” instead. Onesimus “once was useless to you, but now is useful to you and to me”, he writes, and asks Philemon to receive him back “no longer as a slave, but more than a slave, a beloved brother”. Paul offers to pay anything Onesimus owes. The Bible does not tell us what Philemon decided.\n\nHistory leaves a trail, though it is not certain. Ignatius of Antioch, writing on his way to execution in Rome, named an Onesimus as the bishop of the church in Ephesus. Many writers have wondered whether this is the same Onesimus. Scholars are not sure, and tradition says more than the sources do.\n\nColossae itself did not last. According to the Theology of Work Project, it was destroyed by earthquakes in AD 17 and again around the year 60, was rebuilt each time, never regained its early prominence, and by about 400 no longer existed. The town is gone. The letter is still being read.",
+  "readings": "Readers have taken this verse in very different ways, and the differences matter.\n\nMost often today it is read as a word about all work: whatever your job, do it as if for God. Many people find real comfort in it on an ordinary Monday, and the verse supports that. The Theology of Work Project argues that it shows God takes all labor seriously, so even work done under degrading conditions keeps its dignity because God confers it.\n\nOthers read it first as a word spoken to slaves, and they find it hard. A verse that tells people to work well for those who own them can sound like a way of keeping them where they are. Some readers say it must be read with Philemon beside it, where Paul asks for a slave to be received as a brother, and with the next verse, which holds masters to account. Others point out that Paul does not order Philemon to free Onesimus but persuades him, and they find that hard to read.\n\nWhichever way a reader leans, the verse says the same thing about the work: the Lord counts it as service to him, whoever is giving the orders.",
+  "argued": "Roman writers could be sharp about how slaves should be seen, and a few of them pushed against the common view. In one of his letters to Lucilius, the Roman Stoic writer Seneca told his friend how he should look on the people who served him. When people say of them, they are slaves, he answered: [[seneca]] Seneca’s point was about how to treat people. Paul’s was about whom they serve. They did not say the same thing, and neither of them ended the system. Ignatius, writing later to the church in Ephesus, said of its bishop Onesimus: [[ignatius]]",
+  "point": "The verse does not say that all work is easy or fair. It says something smaller and stronger: that work done under another person’s eye is also done under God’s, and that God counts it. Read where it was first spoken, the verse gives dignity to people who had no other claim to it.",
+  "lesson": "Wherever you work, someone sees what you do, even if no one thanks you. This verse does not ask you to pretend a bad job is a good one, and it does not ask you to put up with mistreatment. In its own letter, masters are told to be just, and a slave is called a brother.\n\nWhat it offers is a different way to measure a day. On a day when your boss does not notice, or the work is dull, or you feel like a small part of something big, you can do the next task as well as you can, and treat it as something that matters. You can stop working only for the eyes of those who are watching.\n\nIf you carry a heavy load at work right now, this passage can sit beside you. And if you do not share this faith, the picture still says something true about people: honest work is worth doing well, and people who do it deserve respect.",
+  "echoes": [
+    {
+      "ref": {
+        "book": "1-corinthians",
+        "chapter": 10,
+        "start": 31,
+        "end": 31
+      },
+      "note": "Paul says “do all to the glory of God”, even for something as plain as eating or drinking. The same idea: no part of ordinary life is outside God’s sight."
+    },
+    {
+      "ref": {
+        "book": "ephesians",
+        "chapter": 6,
+        "start": 7,
+        "end": 8
+      },
+      "note": "A sister passage in another letter says to work “with good will doing service as to the Lord and not to men”, and adds that this holds “whether he is bound or free”."
+    },
+    {
+      "ref": {
+        "book": "philemon",
+        "chapter": 1,
+        "start": 16,
+        "end": 16
+      },
+      "note": "In the short letter about Onesimus, Paul asks for him to be received “no longer as a slave, but more than a slave, a beloved brother”. It shows what the verse looked like in one household."
+    }
+  ],
+  "basis": [
+    {
+      "book": "colossians",
+      "chapter": 3,
+      "start": 11,
+      "end": 11
+    },
+    {
+      "book": "colossians",
+      "chapter": 3,
+      "start": 22,
+      "end": 22
+    },
+    {
+      "book": "colossians",
+      "chapter": 3,
+      "start": 24,
+      "end": 24
+    },
+    {
+      "book": "colossians",
+      "chapter": 4,
+      "start": 1,
+      "end": 1
+    },
+    {
+      "book": "colossians",
+      "chapter": 4,
+      "start": 7,
+      "end": 7
+    },
+    {
+      "book": "colossians",
+      "chapter": 4,
+      "start": 9,
+      "end": 9
+    },
+    {
+      "book": "philemon",
+      "chapter": 1,
+      "start": 9,
+      "end": 11
+    },
+    {
+      "book": "philemon",
+      "chapter": 1,
+      "start": 16,
+      "end": 16
+    }
+  ]
+}
