@@ -1,0 +1,190 @@
+{
+  "slug": "james-1-2-3",
+  "review": "ai-unreviewed",
+  "drafted": "ai",
+  "model": "Claude Sonnet 5.5",
+  "written": "2026-12-04",
+  "verse": {
+    "book": "james",
+    "chapter": 1,
+    "start": 2,
+    "end": 3
+  },
+  "hook": "You know the call to count trials as joy. But did you know early tradition says its writer prayed until his knees were like a camel’s?",
+  "story": "The letter opens with a name and little else: “James, a servant of God and of the Lord Jesus Christ”. It does not say how he is related to Jesus. Church tradition says he was the Lord’s brother, and the New Testament holds the pieces that tradition rests on. In Nazareth the crowd asks, “Isn’t this the carpenter, the son of Mary and brother of James, Joses, Judah, and Simon?” John says plainly that “even his brothers didn’t believe in him.” Later Paul lists those who saw Jesus risen, and one line reads, “Then he appeared to James”. In Galatians he writes of his visit to Jerusalem: “But of the other apostles I saw no one except James, the Lord’s brother.”\n\nBy then this James was a leader of the church in the city. When Peter escaped from prison, his message was, “Tell these things to James and to the brothers.” At the meeting where the church weighed what to ask of Gentiles who turned to God, James said, “my judgment is that we don’t trouble those from among the Gentiles who turn to God”. Years later Paul came to Jerusalem, and “Paul went in with us to James; and all the elders were present.”\n\nOutside the Bible, a story was told about how James prayed. The historian Eusebius passes on the account of Hegesippus, who, he says, lived immediately after the apostles. It is tradition. The Bible does not record it, and it comes from writers who were not there. But it shows how the early church remembered him: a man who went into the temple alone and prayed for his people, so long and so often that the account compares his knees to a camel’s, as Eusebius tells it.\n\nThat is the man tradition says wrote, “Count it all joy, my brothers, when you fall into various temptations, knowing that the testing of your faith produces endurance.”",
+  "storyStatus": "history",
+  "sources": [
+    {
+      "title": "Eusebius, Church History, Book II, chapter 23 (New Advent)",
+      "url": "https://www.newadvent.org/fathers/250102.htm"
+    },
+    {
+      "title": "Josephus, Antiquities of the Jews, Book XX (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX"
+    },
+    {
+      "title": "Jerome, Lives of Illustrious Men, chapter 2 (New Advent)",
+      "url": "https://www.newadvent.org/fathers/2708.htm"
+    },
+    {
+      "title": "The Epistle of Straw: Reflections on Luther and the Epistle of James (Themelios)",
+      "url": "https://thegospelcoalition.org/themelios/article/the-epistle-of-straw-reflections-on-luther-and-the-epistle-of-james"
+    }
+  ],
+  "voices": [
+    {
+      "name": "Eusebius of Caesarea",
+      "about": "church historian, passing on what Hegesippus wrote about James",
+      "words": "was frequently found upon his knees begging forgiveness for the people, so that his knees became hard like those of a camel",
+      "source": {
+        "title": "Eusebius, Church History, Book II, chapter 23 (New Advent)",
+        "url": "https://www.newadvent.org/fathers/250102.htm"
+      }
+    },
+    {
+      "name": "Josephus",
+      "about": "Jewish historian of the first century, in his Antiquities of the Jews, on the high priest Ananus",
+      "words": "he assembled the sanhedrim of judges, and brought before them the brother of Jesus, who was called Christ",
+      "source": {
+        "title": "Josephus, Antiquities of the Jews, Book XX (Wikisource)",
+        "url": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX"
+      }
+    },
+    {
+      "id": "luther",
+      "name": "Martin Luther",
+      "about": "in his preface to the New Testament of 1522, as quoted in a Themelios article",
+      "words": "an epistle of straw, compared to these others",
+      "source": {
+        "title": "The Epistle of Straw: Reflections on Luther and the Epistle of James (Themelios)",
+        "url": "https://thegospelcoalition.org/themelios/article/the-epistle-of-straw-reflections-on-luther-and-the-epistle-of-james"
+      }
+    },
+    {
+      "id": "luther-praise",
+      "name": "Martin Luther",
+      "about": "on the same letter, as quoted in the same article",
+      "words": "I praise it and consider it a good book, because it sets up no doctrines of men but vigorously promulgates the law of God.",
+      "source": {
+        "title": "The Epistle of Straw: Reflections on Luther and the Epistle of James (Themelios)",
+        "url": "https://thegospelcoalition.org/themelios/article/the-epistle-of-straw-reflections-on-luther-and-the-epistle-of-james"
+      }
+    }
+  ],
+  "moment": "The letter is addressed “to the twelve tribes which are in the Dispersion”: Jewish believers living away from the land of their fathers. The writer does not promise them that their trouble will pass quickly. A few lines later he calls “a person who endures temptation” blessed, and near the end he points to “the prophets who spoke in the name of the Lord” as an example of “suffering and of perseverance”. He adds that “we call them blessed who endured.”\n\nSo “joy” in the verse is not a smile for a bad day. The reason he gives is one thing: the testing of faith “produces endurance”. The next verse says what endurance is for: “that you may be perfect and complete, lacking in nothing.” The joy looks ahead to what the trial is making, not back at what it costs.",
+  "around": "The letter is practical from start to finish. Right after these verses James turns to something readers need in hard times: “if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach”. Later he warns against hearing without doing: “be doers of the word, and not only hearers”. The joy of the opening is meant to be lived out, not only felt.",
+  "after": "The Bible does not tell how James’s life ended. Outside writers do. The Jewish historian Josephus tells of a high priest named Ananus, who acted in the gap after the death of the governor Festus, when the next governor, Albinus, was still on the road. Ananus called the judges together, brought James before them, and had him and some others stoned. Josephus adds that the most fair-minded citizens disliked what was done and sent word to King Agrippa, and some went to meet Albinus. Agrippa took the high priesthood from Ananus when he had ruled but three months.\n\nEusebius gives the Christian account. Clement says James was thrown from the pinnacle of the temple and beaten to death with a club. Hegesippus tells that as he was being stoned he knelt and asked the Lord God to forgive his killers. These are traditions, written down well after the event. Jerome adds that James ruled the church of Jerusalem for thirty years, until the seventh year of Nero, and was buried near the temple.\n\nHis letter outlived him. Jerome notes that, though some doubted it, it gradually gained authority. Centuries later Luther argued with it, and still kept it in his Bible, though he set it apart from the books he valued most.",
+  "readings": "Most readers have heard the verse as a call to see hard times differently: the testing is not good in itself, but what it can build in a person is. Some take “temptations” to mean outside pressure and trouble, which suits readers scattered from home. Others also hear the pull toward wrong, since the same chapter speaks of a person “drawn away by his own lust and enticed”. The letter uses the word in both settings, so readers differ on which one the opening verses mean, and some hear both.\n\nThere is also a difference in how much the verse promises. Some hear growth that the trial itself brings. Others stress that it speaks of endurance, not of an easy outcome, and they take care not to turn it into a promise that suffering always pays off in this life.",
+  "argued": "The best-known argument around this letter is about the letter itself. In 1522 Martin Luther, who looked in every book for Christ, wrote in his preface to the New Testament that John’s Gospel, Paul’s letters and Peter’s first letter show you Christ, and that by comparison James was [[luther]] According to the Themelios article, by straw he did not mean useless. He meant less pure, in the sense of Paul’s picture of building on a foundation with different materials. Luther did not drop the letter either. The article quotes him saying of it: [[luther-praise]]\n\nThe question of who wrote it is older than Luther. Jerome, around the end of the fourth century, noted that some claimed someone else had published it under James’s name, and that it had gradually gained authority with time. Readers still disagree on authorship, and on how the letter fits with Paul. The verse itself has survived all of it.",
+  "point": "The verse does not call trials pleasant. It says that testing can produce something in a person, endurance, and it was written for scattered readers who needed that, in a letter that tradition ties to a man remembered for his prayer.",
+  "lesson": "This verse was not written for a good week. If you are in the middle of something hard, it does not ask you to pretend it is easy or to feel a joy you do not have. It says something smaller and stronger: what you are going through can be turned into steadiness, and you do not have to face it without a source of wisdom, which is why the letter goes straight on to say you can ask.\n\nLook at the life behind the letter. Tradition remembers James as a man who knelt a long time for other people, in a city that would later turn on him. You do not have to be as strong as that. You can start with one honest prayer today, about the thing that is testing you.\n\nAnd if you do not share this faith, the verse still says something many people have found true by living it: some kinds of strength are only built under weight, and it is not a failure to be tired while it is being built.",
+  "echoes": [
+    {
+      "ref": {
+        "book": "romans",
+        "chapter": 5,
+        "start": 3,
+        "end": 4
+      },
+      "note": "Paul writes “we also rejoice in our sufferings, knowing that suffering produces perseverance”. Same chain as James: a trial, then endurance, then something more."
+    },
+    {
+      "ref": {
+        "book": "1-peter",
+        "chapter": 1,
+        "start": 6,
+        "end": 7
+      },
+      "note": "Peter writes to scattered believers who have “been grieved in various trials”, and he says their faith is tested “by fire”. It names the grief that James leaves unspoken."
+    },
+    {
+      "ref": {
+        "book": "james",
+        "chapter": 5,
+        "start": 10,
+        "end": 11
+      },
+      "note": "Near the end of his own letter James returns to the same word: “Behold, we call them blessed who endured.” Endurance opens and closes the letter."
+    }
+  ],
+  "basis": [
+    {
+      "book": "james",
+      "chapter": 1,
+      "start": 1,
+      "end": 1
+    },
+    {
+      "book": "james",
+      "chapter": 1,
+      "start": 4,
+      "end": 5
+    },
+    {
+      "book": "james",
+      "chapter": 1,
+      "start": 12,
+      "end": 12
+    },
+    {
+      "book": "james",
+      "chapter": 1,
+      "start": 14,
+      "end": 14
+    },
+    {
+      "book": "james",
+      "chapter": 1,
+      "start": 22,
+      "end": 22
+    },
+    {
+      "book": "james",
+      "chapter": 5,
+      "start": 10,
+      "end": 11
+    },
+    {
+      "book": "mark",
+      "chapter": 6,
+      "start": 3,
+      "end": 3
+    },
+    {
+      "book": "john",
+      "chapter": 7,
+      "start": 5,
+      "end": 5
+    },
+    {
+      "book": "1-corinthians",
+      "chapter": 15,
+      "start": 7,
+      "end": 7
+    },
+    {
+      "book": "galatians",
+      "chapter": 1,
+      "start": 19,
+      "end": 19
+    },
+    {
+      "book": "acts",
+      "chapter": 12,
+      "start": 17,
+      "end": 17
+    },
+    {
+      "book": "acts",
+      "chapter": 15,
+      "start": 19,
+      "end": 19
+    },
+    {
+      "book": "acts",
+      "chapter": 21,
+      "start": 18,
+      "end": 18
+    }
+  ]
+}
