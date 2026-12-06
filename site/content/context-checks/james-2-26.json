@@ -1,0 +1,155 @@
+{
+  "slug": "james-2-26",
+  "review": "ai-unreviewed",
+  "drafted": "ai",
+  "model": "Claude Sonnet 5.5",
+  "written": "2026-12-06",
+  "verse": {
+    "book": "james",
+    "chapter": 2,
+    "start": 26,
+    "end": 26
+  },
+  "hook": "You know faith without works is dead. But did you know Martin Luther put the letter that says it at the back of his New Testament?",
+  "story": "The letter does not begin its argument with a theory. It begins with a doorway.\n\nA man walks into the meeting with “a gold ring, in fine clothing”. Right behind him comes “a poor man in filthy clothing”. The people greet the first with “Sit here in a good place” and tell the second, “Stand there”. James does not call this a small mistake of manners. He asks whether they have not “become judges with evil thoughts”.\n\nThen he turns the scene into a question. A brother or sister is “naked and in lack of daily food”, and one of you says, “Go in peace. Be warmed and filled”, yet gives nothing that the body needs. James asks, “what good is it?” The words are kind and the person is still cold.\n\nOnly after that picture does he reach for two names from Israel’s story. One is Abraham, “our father”, who “offered up Isaac his son on the altar”. The other is Rahab, a prostitute in Jericho. Joshua’s two spies came to her house, and she hid them under the stalks of flax on her roof. She told the king’s men that she did not know where they had gone. She also told the spies why: “our hearts melted”, because “the LORD your God, he is God in heaven above, and on earth beneath.” Then she let them down by a cord through the window and sent them to the mountain.\n\nOne man at the top of Israel’s story, one woman at its edge. James says both show that belief becomes visible in what a person does, and he ends with an image no reader forgets: “For as the body apart from the spirit is dead, even so faith apart from works is dead.” A body without breath still has hands and a face. What it lacks is life.",
+  "storyStatus": "scripture",
+  "sources": [
+    {
+      "title": "Luther’s Treatment of the Disputed Books, with his 1522 preface to James (Bible Researcher)",
+      "url": "https://bible-researcher.com/antilegomena.html"
+    },
+    {
+      "title": "Eusebius, Church History, Book II, chapter 23 (CCEL, Christian Classics Ethereal Library)",
+      "url": "https://www.ccel.org/ccel/schaff/npnf201.iii.vii.xxiv.html"
+    },
+    {
+      "title": "Epistle of Saint James (Catholic Encyclopedia, on Catholic Answers)",
+      "url": "https://www.catholic.com/encyclopedia/Epistle-of-Saint-James"
+    },
+    {
+      "title": "The Epistle of Straw? Reflections on Luther and the Epistle of James (Themelios, The Gospel Coalition)",
+      "url": "https://thegospelcoalition.org/themelios/article/the-epistle-of-straw-reflections-on-luther-and-the-epistle-of-james"
+    }
+  ],
+  "voices": [
+    {
+      "id": "luther-praise",
+      "name": "Martin Luther",
+      "about": "reformer, in his 1522 preface to the Epistle of James, on what he valued in it",
+      "words": "I praise it and consider it a good book, because it sets up no doctrines of men",
+      "source": {
+        "title": "Luther’s Treatment of the Disputed Books, with his 1522 preface to James (Bible Researcher)",
+        "url": "https://bible-researcher.com/antilegomena.html"
+      }
+    },
+    {
+      "id": "luther-against",
+      "name": "Martin Luther",
+      "about": "in the same preface, on what troubled him",
+      "words": "it is flatly against St. Paul and all the rest of Scripture in ascribing justification to works",
+      "source": {
+        "title": "Luther’s Treatment of the Disputed Books, with his 1522 preface to James (Bible Researcher)",
+        "url": "https://bible-researcher.com/antilegomena.html"
+      }
+    },
+    {
+      "id": "eusebius",
+      "name": "Eusebius of Caesarea",
+      "about": "church historian, writing around 325, on the letter of James",
+      "words": "But it is to be observed that it is disputed",
+      "source": {
+        "title": "Eusebius, Church History, Book II, chapter 23 (CCEL, Christian Classics Ethereal Library)",
+        "url": "https://www.ccel.org/ccel/schaff/npnf201.iii.vii.xxiv.html"
+      }
+    }
+  ],
+  "moment": "James writes to believers who, in his words, are trying to hold “the faith of our glorious Lord Jesus Christ”. The letter is blunt, and it is aimed at people inside the community, not at outsiders. He calls them “my brothers” again and again, and he is not asking whether they believe anything. He is asking what their belief does when a hungry person stands in front of them.\n\nThe line at the end of the chapter is the last step of a short argument. A man says he has faith, another says he has works, and James answers, “Show me your faith without works, and I will show you my faith by my works.” He then says even the demons believe, and shudder, so belief alone is not what he is measuring. Verse 26 closes the case with the picture of the body and the spirit.",
+  "around": "Just before the verse, James writes that “Mercy triumphs over judgment”, and earlier in the letter he tells his readers to “be doers of the word, and not only hearers”. He describes pure religion as visiting “the fatherless and widows in their affliction”. The verse is part of a letter that keeps returning to one point: what you believe has to reach the person in front of you.\n\nThe argument also leans on Scripture. James quotes “Abraham believed God, and it was accounted to him as righteousness”, and says that faith “worked with his works”. He does not say works replace faith. He says they finish it: “by works faith was perfected”.",
+  "after": "In the Bible, the words of James were not the last word on faith. Paul wrote of Abraham, “Abraham believed God, and it was accounted to him for righteousness”, yet he also wrote of “faith working through love”. Many readers hear the two as agreeing: both ask for a faith that is real and a love that acts.\n\nHistory is where the fight happened. The Catholic Encyclopedia says Eusebius counted the letter among the contested writings. In 1522 Martin Luther placed James, Hebrews, Jude and Revelation at the end of his New Testament, apart from the books he called chief, and he judged that it was not the writing of an apostle. In his general preface he called it an epistle of straw compared with the great letters of Paul. A study in Themelios notes that Luther meant the word in a comparative sense, and that the phrase was dropped from his German Bibles after 1537. The same study says he later preached five times on James, and that he had said he would not stop anyone from valuing the letter.\n\nThe other side answered formally. The Catholic Encyclopedia says the Council of Trent defined the letter to be canonical. So a sentence about a body without breath ended up on the edge of one of the great arguments of the Reformation.",
+  "readings": "Many readers hear James and Paul as two voices that agree. Paul writes, “We maintain therefore that a man is justified by faith apart from the works of the law”, and asks about Abraham, “For if Abraham was justified by works, he has something to boast about, but not toward God.” On this reading Paul is arguing against people who thought the works of the law, such as circumcision, could earn a place with God, while James is arguing against people who thought a belief with no life in it was enough. They answer different questions, and both point to a faith that is alive.\n\nSome teachers say the two really do use the word justified differently, and that James is speaking of how a faith is shown to be real to other people, while Paul is speaking of how a person is accepted by God.\n\nA third reading, held by some in the sixteenth century and since, finds the two harder to fit together and takes James to be a weaker witness on the heart of the gospel. Churches have not settled this the same way, and each reading above is held by serious and devoted readers.",
+  "argued": "The early church was not sure at first what to do with this short letter. Eusebius of Caesarea, the church historian of about the year 325, wrote of it: [[eusebius]] The letter stayed in the Bible.\n\nMore than a thousand years later it caused a quarrel of its own. In 1522 Martin Luther wrote a preface to it. He was generous in one place: [[luther-praise]] And he was sharp in another: [[luther-against]] Others have answered him from the text itself, and the debate between his readers and the letter’s defenders is still open, side by side and unresolved.",
+  "point": "Verse 26 is not a rival to grace. It is a picture of what faith looks like when it is alive. A body without breath still has all its parts, and what it lacks is life. James asks his readers whether their belief has any life in it for the person who is hungry at the door.",
+  "lesson": "This verse does not ask you to earn anything. It asks you to look at what your belief is doing.\n\nJames starts with a doorway and a cold, hungry person. That may be the best place to begin. Is there someone near you, in your family, your street or your church, who needs more than kind words? A meal, a ride, an hour of your time, a phone call to someone who is alone?\n\nYou do not have to settle the old argument between Luther and his critics to take the next step. Whatever you decide about that argument, the letter itself is plain that a faith that never moves toward other people is not what it describes. You could read this chapter again this week, slowly, and ask what one small, real act of care could look like today.\n\nIf you do not share this faith, the picture still says something true about people: words with nothing behind them are cheap, and care you can see is not.",
+  "echoes": [
+    {
+      "ref": {
+        "book": "galatians",
+        "chapter": 5,
+        "start": 6,
+        "end": 6
+      },
+      "note": "Paul, the writer Luther set against James, says what counts is “faith working through love”. The two letters meet on a faith that does something."
+    },
+    {
+      "ref": {
+        "book": "ephesians",
+        "chapter": 2,
+        "start": 10,
+        "end": 10
+      },
+      "note": "After saying grace is a gift and not of works, Paul writes that we are “created in Christ Jesus for good works”. Works are the fruit of faith."
+    },
+    {
+      "ref": {
+        "book": "1-john",
+        "chapter": 3,
+        "start": 17,
+        "end": 18
+      },
+      "note": "John asks how God’s love can remain in someone who sees a brother in need and closes his heart, and urges love “in deed and truth”, the same hungry brother as in James."
+    },
+    {
+      "ref": {
+        "book": "hebrews",
+        "chapter": 11,
+        "start": 31,
+        "end": 31
+      },
+      "note": "Hebrews names Rahab too: “By faith Rahab the prostitute didn’t perish with those who were disobedient”. Her faith and her welcome of the spies are one story."
+    }
+  ],
+  "basis": [
+    {
+      "book": "james",
+      "chapter": 2,
+      "start": 1,
+      "end": 25
+    },
+    {
+      "book": "james",
+      "chapter": 1,
+      "start": 22,
+      "end": 25
+    },
+    {
+      "book": "james",
+      "chapter": 1,
+      "start": 27,
+      "end": 27
+    },
+    {
+      "book": "joshua",
+      "chapter": 2,
+      "start": 1,
+      "end": 16
+    },
+    {
+      "book": "romans",
+      "chapter": 3,
+      "start": 28,
+      "end": 28
+    },
+    {
+      "book": "romans",
+      "chapter": 4,
+      "start": 1,
+      "end": 3
+    },
+    {
+      "book": "galatians",
+      "chapter": 5,
+      "start": 6,
+      "end": 6
+    }
+  ]
+}
