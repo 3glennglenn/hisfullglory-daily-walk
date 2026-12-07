@@ -1,0 +1,169 @@
+{
+  "slug": "1-peter-5-7",
+  "review": "ai-unreviewed",
+  "drafted": "ai",
+  "model": "Claude Sonnet 5.5",
+  "written": "2026-12-07",
+  "verse": {
+    "book": "1-peter",
+    "chapter": 5,
+    "start": 7,
+    "end": 7
+  },
+  "hook": "You know the line about giving God your worries. But did you know the word for giving them is the one used when cloaks were thrown on a colt?",
+  "story": "Peter was writing to people who were far from home and under strain. The letter opens by greeting “the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia”. Later he tells them, “don’t be astonished at the fiery trial which has come upon you”. He allows that some of them may be insulted for the name of Christ. These are the people who hear our verse.\n\nThen comes the instruction: “casting all your worries on him, because he cares for you.” The Greek verb for casting, epiriptō, turns up only twice in the whole New Testament. The other place is Luke 19:35. On the road into Jerusalem the disciples “threw their cloaks on the colt and sat Jesus on them.” The word there is about weight: something is lifted off one carrier and set on another. A lexicon page describes the word as an intentional act of shifting a burden from one place to another, whether literally or figuratively. In Luke the weight is cloaks, and the animal carries the King. In Peter the weight is worry.\n\nThe verse also does not stand alone. Peter’s words closely match an older line, Psalm 55:22: “Cast your burden on the LORD and he will sustain you.” In that psalm the speaker says, “I am restless in my complaint, and moan”. So the older line was spoken by someone in distress, not by someone calm.\n\nThe reason Peter gives is short: because he cares for you. He does not say the trouble is small. In the very next verse he tells them to be watchful and that their brothers around the world “are undergoing the same sufferings.” The care is real, and so is the road.",
+  "storyStatus": "history",
+  "sources": [
+    {
+      "title": "Strong’s Greek 1977, epiriptō: to throw upon, with its two occurrences (Bible Hub)",
+      "url": "https://biblehub.com/greek/1977.htm"
+    },
+    {
+      "title": "Eusebius, Church History, Book II, chapter 25 (New Advent)",
+      "url": "https://www.newadvent.org/fathers/250102.htm"
+    },
+    {
+      "title": "Eusebius, Church History, Book III, chapter 1 (New Advent)",
+      "url": "https://www.newadvent.org/fathers/250103.htm"
+    },
+    {
+      "title": "Tacitus, Annals, Book 15, chapter 44 (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15"
+    },
+    {
+      "title": "Wikipedia: First Epistle of Peter",
+      "url": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter"
+    }
+  ],
+  "voices": [
+    {
+      "id": "tacitus",
+      "name": "Tacitus",
+      "about": "Roman historian, writing about the Christians of Rome after the great fire of the year 64",
+      "words": "Mockery of every sort was added to their deaths.",
+      "source": {
+        "title": "Tacitus, Annals, Book 15, chapter 44 (Wikisource)",
+        "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15"
+      }
+    },
+    {
+      "name": "Eusebius of Caesarea",
+      "about": "church historian, writing around 325 on the end of Peter and Paul",
+      "words": "It is, therefore, recorded that Paul was beheaded in Rome itself, and that Peter likewise was crucified under Nero.",
+      "source": {
+        "title": "Eusebius, Church History, Book II, chapter 25 (New Advent)",
+        "url": "https://www.newadvent.org/fathers/250102.htm"
+      }
+    }
+  ],
+  "moment": "Look at the verse just before it: “Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time”. Casting worry is not a trick for feeling better. It is humility with a task attached: stop carrying alone what is not yours to hold, and put it where a strong hand is.\n\nThen look at what follows at once: “Be sober and self-controlled. Be watchful.” The same breath that says to let go of worry also says to stay awake. Peter does not offer a life without danger. He says there is Someone to carry the weight while you keep your eyes open.\n\nAnd the people hearing it were not carefree. Peter closes the letter by sending greetings from “She who is in Babylon”, and so does “Mark, my son.” Most scholars take Babylon as a name for Rome, the city where the letter was written.",
+  "around": "The chapter begins with elders, the shepherds of the flock, and ends with a promise that God will “perfect, establish, strengthen, and settle you” after you have suffered a little while. Our verse stands between: a command to humble yourself, a line about worry, and a warning to watch. The letter holds trouble and comfort in the same hands.\n\nJesus had spoken like this before: “Therefore I tell you, don’t be anxious for your life”, and he asked, “Which of you by being anxious, can add one moment to his lifespan?” Peter’s line sits close to it.",
+  "after": "What happened to the readers is not recorded in the Bible. What the letter was written into can be read in history. In the year 64, after the great fire of Rome, the Roman historian Tacitus says Nero blamed a group called Christians. He describes cruel punishments, and then says that a feeling of compassion arose. Scholars debate whether the letter’s own readers in Asia Minor suffered anything like it.\n\nEarlier, when Peter was kept in prison, Acts tells us “constant prayer was made by the assembly to God for him.” Jesus had told him in John 21 that when he was old another would “carry you where you don’t want to go”, and John says this signified by what kind of death he would glorify God.\n\nChurch tradition says that was Rome. Around the year 325 Eusebius wrote that Peter and Paul died there under Nero. Eusebius goes on to say the apostles’ names were kept in the cemeteries of that place to his own day. The man who wrote “he cares for you” had a lot of years to find out how far that care reached.",
+  "readings": "Most readers hear this as a personal invitation: bring what weighs on you to God in prayer. Others stress the plural. Peter is writing to a whole community, and casting worries may be something done together, as a church that carries one another.\n\nSome notice that the verb is a single decisive act, and read it as a once-for-all handing over. Others point out that worry comes back, and read it as something a person does again each time it does.\n\nScholars also differ about the letter itself. It names Peter as its author, yet according to one summary most scholars conclude it expresses the Christian tradition at Rome associated with him, while others, such as Karen Jobes, lean toward Peter as author, perhaps with a secretary. They also disagree whether the suffering of its readers was social insult or official persecution. Those questions do not change the plain words of the verse.",
+  "argued": "Two writers, far apart in time, frame the world this letter was written into. The Roman historian Tacitus wrote about the Christians of Rome after the great fire of 64: [[tacitus]] Scholars still disagree about how closely the suffering of the letter’s own readers matched this. Some see social insult, others official persecution, and the letter itself does not settle it.",
+  "point": "The verse comes out of a hard setting. It does not say that worry is foolish. It says that a worn-out person may set the weight on God, and gives a reason: he cares for you.",
+  "lesson": "You may be carrying something right now that you cannot put down: a bill, a diagnosis, a child, a decision that will not settle. This verse does not tell you to feel nothing. It gives you a picture. The disciples took their cloaks off their own shoulders and put them on the colt. You can do the same with your worry, in words, in prayer, as often as you need to.\n\nPeter says the reason is that God cares. He does not say the trouble will vanish, and he does not say what you will feel afterward. He wrote to people in real trouble, and he told them to stay watchful too.\n\nIf prayer is new to you, start small. Name the one thing that weighs most, out loud or on paper, and hand it over. You could read Psalm 55 to find words for it. And if you do not share this faith, the verse still says something true about people: no one is meant to carry everything alone.",
+  "echoes": [
+    {
+      "ref": {
+        "book": "psalms",
+        "chapter": 55,
+        "start": 22,
+        "end": 22
+      },
+      "note": "The psalm Peter is echoing: “Cast your burden on the LORD and he will sustain you.” Written by someone in real distress, it says God sustains the one who hands it over."
+    },
+    {
+      "ref": {
+        "book": "matthew",
+        "chapter": 6,
+        "start": 26,
+        "end": 26
+      },
+      "note": "Jesus points to the birds and says, “Your heavenly Father feeds them.” The reason not to be anxious is the same as in Peter: the Father cares."
+    },
+    {
+      "ref": {
+        "book": "philippians",
+        "chapter": 4,
+        "start": 6,
+        "end": 6
+      },
+      "note": "Paul gives the practice behind the verse: “In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.”"
+    }
+  ],
+  "basis": [
+    {
+      "book": "1-peter",
+      "chapter": 1,
+      "start": 1,
+      "end": 1
+    },
+    {
+      "book": "1-peter",
+      "chapter": 4,
+      "start": 12,
+      "end": 14
+    },
+    {
+      "book": "1-peter",
+      "chapter": 5,
+      "start": 6,
+      "end": 6
+    },
+    {
+      "book": "1-peter",
+      "chapter": 5,
+      "start": 8,
+      "end": 10
+    },
+    {
+      "book": "1-peter",
+      "chapter": 5,
+      "start": 13,
+      "end": 13
+    },
+    {
+      "book": "luke",
+      "chapter": 19,
+      "start": 35,
+      "end": 35
+    },
+    {
+      "book": "psalms",
+      "chapter": 55,
+      "start": 2,
+      "end": 2
+    },
+    {
+      "book": "psalms",
+      "chapter": 55,
+      "start": 22,
+      "end": 22
+    },
+    {
+      "book": "matthew",
+      "chapter": 6,
+      "start": 25,
+      "end": 27
+    },
+    {
+      "book": "acts",
+      "chapter": 12,
+      "start": 5,
+      "end": 5
+    },
+    {
+      "book": "john",
+      "chapter": 21,
+      "start": 18,
+      "end": 19
+    },
+    {
+      "book": "philippians",
+      "chapter": 4,
+      "start": 6,
+      "end": 6
+    }
+  ]
+}
