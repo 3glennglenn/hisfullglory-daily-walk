@@ -1,0 +1,124 @@
+{
+  "slug": "1-john-4-8",
+  "review": "ai-unreviewed",
+  "drafted": "ai",
+  "model": "Claude Sonnet 5.5",
+  "written": "2026-12-08",
+  "verse": {
+    "book": "1-john",
+    "chapter": 4,
+    "start": 8,
+    "end": 8
+  },
+  "hook": "You know “God is love”. But did you know the letter says it to a community that people had walked out of?",
+  "story": "Before the letter says that God is love, it has already said something painful: “They went out from us, but they didn’t belong to us”.\n\nSomeone had left. The letter does not say who they were or how many, only that the writer sees them as people who deny “that Jesus is the Christ”, and that these things are written “concerning those who would lead you astray.” So the first readers are in a hard season, and the writer opens this very chapter with a warning: “don’t believe every spirit, but test the spirits”.\n\nThen, in the middle of all that sorting, the writer says the plainest thing in the whole letter: “Beloved, let’s love one another, for love is of God”. And a verse later: “He who doesn’t love doesn’t know God, for God is love.”\n\nThe letter never names its writer. Early Christian writers tied it to John, the apostle. Whoever wrote it, notice what the sentence is doing. It is not a poster slogan. It is said to people in the middle of a split, and it is a test as much as a comfort.",
+  "storyStatus": "scripture",
+  "sources": [
+    {
+      "title": "Augustine, Ten Homilies on the First Epistle of John, Homily 7 (New Advent)",
+      "url": "https://www.newadvent.org/fathers/170207.htm"
+    },
+    {
+      "title": "Augustine, Homily 7 on the First Epistle of John, Nicene and Post-Nicene Fathers (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_I/Volume_VII/First_Epistle_of_John/Part_7"
+    },
+    {
+      "title": "Eusebius, Church History, Book III, including chapter 23 on John (New Advent)",
+      "url": "https://www.newadvent.org/fathers/250103.htm"
+    },
+    {
+      "title": "Jerome, Lives of Illustrious Men, chapter 9 on John (New Advent)",
+      "url": "https://www.newadvent.org/fathers/2708.htm"
+    },
+    {
+      "title": "St. Jerome on St. John the Evangelist, quoting his Commentary on Galatians (Fr. Z’s Blog)",
+      "url": "https://wdtprs.com/?p=29448"
+    }
+  ],
+  "voices": [
+    {
+      "id": "augustine",
+      "name": "Augustine of Hippo",
+      "about": "bishop in North Africa, preaching on the First Letter of John",
+      "words": "Love, and do what thou wilt: whether thou hold thy peace, through love hold thy peace",
+      "source": {
+        "title": "Augustine, Homily 7 on the First Epistle of John, Nicene and Post-Nicene Fathers (Wikisource)",
+        "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_I/Volume_VII/First_Epistle_of_John/Part_7"
+      }
+    }
+  ],
+  "moment": "Look at how the letter builds the sentence. It does not begin with a definition. It begins with a command that it calls both old and new: “an old commandment which you had from the beginning”, and then “a new commandment”. The Gospel of John records Jesus saying it at a supper with his disciples: “A new commandment I give to you, that you love one another.”\n\nThen the letter says what the love looks like. It starts with God, not with us: “In this is love, not that we loved God, but that he loved us, and sent his Son as the atoning sacrifice for our sins.” And it asks what that means for people: “if God loved us in this way, we also ought to love one another.” Earlier in the letter it had said the same in plain deeds: “let’s not love in word only, or with the tongue only, but in deed and truth.”\n\nThe test is sharp, and the letter knows it. A person who claims to love God and “hates his brother, he is a liar”, it says. It also explains why: “No one has seen God at any time. If we love one another, God remains in us”. The God no one can see is known, the letter says, where people love.",
+  "around": "The sentence comes back eight verses later, and this time it carries a promise: “God is love, and he who remains in love remains in God, and God remains in him.” A little further on is a line many readers carry with them: “There is no fear in love; but perfect love casts out fear”.\n\nThe letter also sets a dark picture beside this one. Earlier it points to Cain, “who was of the evil one and killed his brother.” Love and its opposite are both seen in how people treat their brothers and sisters.",
+  "after": "Within the letter itself, love is made the sign of life: “we have passed out of death into life”, it says, “because we love the brothers”.\n\nWhat became of the writer is told by early tradition, not by the Bible. Jerome, writing in the fourth century, says the apostle John stayed at Ephesus until the time of the emperor Trajan, and was buried near the city. Eusebius, a historian writing around 325, keeps a story he took from Clement of Alexandria: John entrusted a young man to a bishop, the young man fell in with robbers and became their leader, and the old apostle went out after him. Clement says the young man stopped, wept, and was brought back to the church. Tradition, not scripture.\n\nJerome adds a picture of John in his last years. Carried to the church with difficulty and too weak to preach at length, he would say at each meeting only that the believers should love one another. When his hearers asked why he kept saying it, Jerome says, John answered that it is the Lord’s command, and that if this alone is done, it is enough. Jerome is telling this long after the fact and gives no earlier source, so it is best read as how the church remembered John, not as a record.",
+  "readings": "Most readers hear “God is love” as a statement about who God is: love is not something God sometimes does, it is what he is like. The letter itself ties it to the cross: “In this is love, not that we loved God, but that he loved us”. God’s love, on that reading, is defined by what God did, not by what people feel.\n\nA second question is the first half of the verse. “He who doesn’t love doesn’t know God” can be heard as a hard line, a test that sorts people. It can also be heard as a description: knowing God changes how a person loves, and where there is no love, something is missing. Readers have held both, and the letter’s own blunt style in the verses around it leaves room for each.\n\nA third point is about direction. The sentence does not say that whatever people call love is God. It says God is love, and the letter then describes that love by what God did for us.",
+  "argued": "Augustine of Hippo preached on this letter in a church that had been torn by a split, and he turned its love command against the people who had caused it. In the same sermon he gives the line that is often quoted from him: [[augustine]] He goes on to say that the root of love inside a person can bring forth only what is good. The people he was answering had, in his view, broken that love. Others may weigh the dispute differently, but his reading shows how early the verse was used as a test of a church’s life together.",
+  "point": "The sentence is both comfort and challenge. It tells hurt people that God is love, and it tells anyone who says they know God what that knowledge should look like: love for the person in front of them, in deed and truth.",
+  "lesson": "If you have ever been left, or have watched people walk out of a place you thought was home, this letter speaks to you. It does not pretend that the hurt is small. It says that God is love, and that this love began before you did anything: “he loved us”.\n\nThe letter also asks a question of you, and it is a fair one: where is love needed near you today? Not as a feeling to produce, but as something you can do. A phone call, an apology, a meal for someone, a quiet decision not to hold a grudge.\n\nYou can pray something simple, asking for help to love well, and read the chapter, 1 John 4, slowly. If you do not share this faith, the verse still names a standard many people recognize: that caring about people means little if it never shows in how you treat them.",
+  "echoes": [
+    {
+      "ref": {
+        "book": "exodus",
+        "chapter": 34,
+        "start": 6,
+        "end": 6
+      },
+      "note": "When God passes by Moses, the name he proclaims is “a merciful and gracious God, slow to anger”. The love in the letter has this long history."
+    },
+    {
+      "ref": {
+        "book": "hosea",
+        "chapter": 11,
+        "start": 8,
+        "end": 9
+      },
+      "note": "The prophet hears God say of a people who left him, “my compassion is aroused”. Even toward those who walked away, the heart of God is not cold."
+    },
+    {
+      "ref": {
+        "book": "romans",
+        "chapter": 5,
+        "start": 8,
+        "end": 8
+      },
+      "note": "Paul says that God shows his love “while we were yet sinners, Christ died for us”. Like the letter, he starts with what God did, not with what we earned."
+    }
+  ],
+  "basis": [
+    {
+      "book": "1-john",
+      "chapter": 2,
+      "start": 7,
+      "end": 8
+    },
+    {
+      "book": "1-john",
+      "chapter": 2,
+      "start": 18,
+      "end": 26
+    },
+    {
+      "book": "1-john",
+      "chapter": 3,
+      "start": 11,
+      "end": 18
+    },
+    {
+      "book": "1-john",
+      "chapter": 4,
+      "start": 1,
+      "end": 7
+    },
+    {
+      "book": "1-john",
+      "chapter": 4,
+      "start": 9,
+      "end": 21
+    },
+    {
+      "book": "john",
+      "chapter": 13,
+      "start": 34,
+      "end": 34
+    }
+  ]
+}
