@@ -1,0 +1,171 @@
+{
+  "slug": "matthew-5-14",
+  "review": "ai-unreviewed",
+  "drafted": "ai",
+  "model": "Claude Sonnet 5.5",
+  "written": "2026-12-09",
+  "verse": {
+    "book": "matthew",
+    "chapter": 5,
+    "start": 14,
+    "end": 14
+  },
+  "hook": "You know the city on a hill from famous speeches. But did you know Jesus first said it to his disciples, after he saw the crowds and went up a mountain?",
+  "story": "Before Jesus says a word about light, he climbs a hill.\n\nMatthew has just told us who was following him: “Great multitudes from Galilee, Decapolis, Jerusalem, Judea, and from beyond the Jordan followed him.” Then comes the scene. “Seeing the multitudes, he went up onto the mountain. When he had sat down, his disciples came to him.”\n\nWhat he says first is a list of blessings: for the poor in spirit, for those who mourn, for the gentle, for the merciful. Then the blessings turn hard: “Blessed are you when people reproach you, persecute you, and say all kinds of evil against you falsely, for my sake.” He tells them to “Rejoice, and be exceedingly glad”.\n\nAnd right after that, he gives them two names. “You are the salt of the earth”, and “You are the light of the world.” He does not say you should try to become light, or that you will be light one day. He says you are. Then he reaches for a picture of a city on a hilltop: “A city located on a hill can’t be hidden.”",
+  "storyStatus": "history",
+  "sources": [
+    {
+      "title": "John Winthrop, A Model of Christian Charity, 1630 (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/A_Model_of_Christian_Charity"
+    },
+    {
+      "title": "Justin Taylor, An FAQ on America as a City on a Hill (The Gospel Coalition)",
+      "url": "https://www.thegospelcoalition.org/blogs/evangelical-history/an-faq-on-america-as-a-city-on-a-hill/"
+    },
+    {
+      "title": "Ronald Reagan, Farewell Address to the Nation, January 11, 1989 (Reagan Presidential Library)",
+      "url": "https://www.reaganlibrary.gov/archives/speech/farewell-address-nation"
+    },
+    {
+      "title": "Chrysostom, Homily 15 on the Gospel of Matthew (New Advent)",
+      "url": "https://www.newadvent.org/fathers/200115.htm"
+    }
+  ],
+  "voices": [
+    {
+      "id": "chrysostom",
+      "name": "John Chrysostom",
+      "about": "early church preacher, in his Homily 15 on the Gospel of Matthew",
+      "words": "For when virtue is so great, it cannot lie hidden, though its pursuer shade it over ten thousand fold.",
+      "source": {
+        "title": "Chrysostom, Homily 15 on the Gospel of Matthew (New Advent)",
+        "url": "https://www.newadvent.org/fathers/200115.htm"
+      }
+    },
+    {
+      "id": "winthrop",
+      "name": "John Winthrop",
+      "about": "in A Model of Christian Charity, headed as written on board the Arbella, 1630, in the spelling of the original",
+      "words": "For wee must consider that wee shall be as a citty upon a hill. The eies of all people are uppon us.",
+      "source": {
+        "title": "John Winthrop, A Model of Christian Charity, 1630 (Wikisource)",
+        "url": "https://en.wikisource.org/wiki/A_Model_of_Christian_Charity"
+      }
+    },
+    {
+      "id": "winthrop-warning",
+      "name": "John Winthrop",
+      "about": "a few lines on in the same text, on what would follow if the colonists failed",
+      "words": "if wee shall deale falsely with our God in this worke wee haue undertaken, and soe cause him to withdrawe his present help from us",
+      "source": {
+        "title": "John Winthrop, A Model of Christian Charity, 1630 (Wikisource)",
+        "url": "https://en.wikisource.org/wiki/A_Model_of_Christian_Charity"
+      }
+    },
+    {
+      "id": "reagan",
+      "name": "Ronald Reagan",
+      "about": "fortieth president of the United States, in his farewell address on January 11, 1989",
+      "words": "But in my mind it was a tall, proud city built on rocks stronger than oceans, wind-swept, God-blessed,",
+      "source": {
+        "title": "Ronald Reagan, Farewell Address to the Nation, January 11, 1989 (Reagan Presidential Library)",
+        "url": "https://www.reaganlibrary.gov/archives/speech/farewell-address-nation"
+      }
+    }
+  ],
+  "moment": "Jesus is sitting, and the people he addresses are his disciples. The words that come just before are about being insulted and persecuted for his sake, and the words that come just after are about a lamp. The picture of the city sits between them.\n\nThe crowds were there too. When Jesus finished, Matthew says, “the multitudes were astonished at his teaching, for he taught them with authority, and not like the scribes.” So the saying was heard by many, but it was spoken to the disciples first.",
+  "around": "The verse is the middle of three pictures. First salt: “You are the salt of the earth”. Then the city. Then a lamp: “Neither do you light a lamp and put it under a measuring basket, but on a stand; and it shines to all who are in the house.”\n\nAll three are about the same thing, something that does its work by being what it is. Salt that has lost its flavor is “good for nothing”. A lamp under a basket has no use. A city on a hill is simply seen.\n\nThen Jesus says what the light is for: “Even so, let your light shine before men, that they may see your good works and glorify your Father who is in heaven.” The light is not meant to end with the one who shines.",
+  "after": "Matthew ends his Gospel on a mountain too. The eleven disciples went to “the mountain where Jesus had sent them”, and there he sent them out: “Go and make disciples of all nations”. In Acts, before he leaves, Jesus tells them they will be witnesses “in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”\n\nThat is how it went. When a great persecution arose in Jerusalem, Acts records that those who were scattered abroad “went around preaching the word.” Later, Acts records that Paul and Barnabas said that the Lord had commanded them, “I have set you as a light for the Gentiles, that you should bring salvation to the uttermost parts of the earth.”\n\nThe picture traveled far outside the Bible too. In 1630 John Winthrop used a city upon a hill in a text headed as written on board the Arbella, on the ocean voyage to New England. According to Justin Taylor, the historian Richard Gamble found no evidence of anyone quoting that text before 1838. Taylor writes that John F. Kennedy used the image in January 1961, before he took office, and that Ronald Reagan added the word shining in his 1980 campaign. When Reagan left office in 1989, he came back to it in his farewell address.",
+  "readings": "The plainest reading comes first. A city on a hill is seen, so the people Jesus is talking to will be seen too. Whatever they do, others will notice, and Jesus wants what they notice to be good works that lead people to praise God, not to praise the disciples.\n\nA second reading says: begin with who you are. Justin Taylor, writing for The Gospel Coalition, reads the passage as identity before mission. Because the disciples are light, they are to let it shine. The command comes after the name.\n\nA third reading took the image into politics. Winthrop spoke of a city upon a hill for a small colony, and later speakers used the same words for a whole country. Taylor, for one, argues that Winthrop meant a warning, not a claim to a special mission. Whatever one thinks of such use, Jesus said the words to his followers. One thing holds on every reading: the verse is about being watched, and about what that asks of those who are.",
+  "argued": "Long before there was an America, the preacher John Chrysostom, working through Matthew in his Homily 15, took the city as a picture of how goodness cannot be kept in the dark: [[chrysostom]]\n\nIn 1630, aboard a ship bound for New England, John Winthrop put the same picture to a very different use. [[winthrop]] A few lines later he warned of what would follow if the colonists failed: [[winthrop-warning]] Taylor argues that Winthrop meant it as a warning, not as a claim of a special mission.\n\nIn the twentieth century the picture was used for a nation. Ronald Reagan, in his farewell address, said what the city had looked like to him: [[reagan]]\n\nSo the same few words have been read as a duty for a church, a warning to colonists and a picture of a country. The verse itself is addressed to his disciples. The argument is over what happens when later speakers borrow his picture.",
+  "point": "Said alone, the verse can sound like a slogan. In its place, it is a teacher on a mountain telling followers who have just been warned of insults what they already are, followed at once by a lamp on a stand and the reason for all of it: that others may “glorify your Father who is in heaven.” The light is meant to point past itself.",
+  "lesson": "Some days it can feel as if nobody sees what you do. This verse says something steadier: the things you do are seen, whether you notice or not.\n\nBut look at how Jesus says it. He does not tell you to put on a show. A city on a hill is not trying to be seen, it is just there, and that is enough. The light he describes is made of good works, quiet ones as often as loud ones, and its purpose is that others may look past you and think well of God.\n\nIt also begins with a gift, not a task. Before he says shine, he says you are the light. If you follow Jesus, you can start there, with what he already says about you, and let the doing grow out of it. If you do not share this faith, the picture still holds something true: people often notice how those who say they hold a high standard actually live. You can ask yourself what you want that to show.",
+  "echoes": [
+    {
+      "ref": {
+        "book": "isaiah",
+        "chapter": 2,
+        "start": 2,
+        "end": 3
+      },
+      "note": "Isaiah sees the mountain of the LORD raised up so that “all nations shall flow to it.” It is the same picture of a place set high that draws people toward God."
+    },
+    {
+      "ref": {
+        "book": "isaiah",
+        "chapter": 60,
+        "start": 1,
+        "end": 3
+      },
+      "note": "The prophet calls Jerusalem to “Arise, shine”, because “Nations will come to your light”. The light was never meant to stay in one place."
+    },
+    {
+      "ref": {
+        "book": "philippians",
+        "chapter": 2,
+        "start": 15,
+        "end": 15
+      },
+      "note": "Paul tells believers in a hard place that they are “seen as lights in the world”. Like Jesus, he describes light as what they are, not what they put on."
+    },
+    {
+      "ref": {
+        "book": "1-peter",
+        "chapter": 2,
+        "start": 12,
+        "end": 12
+      },
+      "note": "Peter asks for “good behavior among the nations” so that people “glorify God”, the same aim Jesus gives the light in Matthew 5:16."
+    }
+  ],
+  "basis": [
+    {
+      "book": "matthew",
+      "chapter": 5,
+      "start": 1,
+      "end": 13
+    },
+    {
+      "book": "matthew",
+      "chapter": 5,
+      "start": 15,
+      "end": 16
+    },
+    {
+      "book": "matthew",
+      "chapter": 4,
+      "start": 25,
+      "end": 25
+    },
+    {
+      "book": "matthew",
+      "chapter": 7,
+      "start": 28,
+      "end": 29
+    },
+    {
+      "book": "matthew",
+      "chapter": 28,
+      "start": 16,
+      "end": 19
+    },
+    {
+      "book": "acts",
+      "chapter": 1,
+      "start": 8,
+      "end": 8
+    },
+    {
+      "book": "acts",
+      "chapter": 8,
+      "start": 1,
+      "end": 4
+    },
+    {
+      "book": "acts",
+      "chapter": 13,
+      "start": 46,
+      "end": 47
+    }
+  ]
+}
