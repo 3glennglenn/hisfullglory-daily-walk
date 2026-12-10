@@ -1,0 +1,154 @@
+{
+  "slug": "matthew-22-39",
+  "review": "ai-unreviewed",
+  "drafted": "ai",
+  "model": "Claude Sonnet 5.5",
+  "written": "2026-12-10",
+  "verse": {
+    "book": "matthew",
+    "chapter": 22,
+    "start": 39,
+    "end": 39
+  },
+  "hook": "You know Jesus said to love your neighbor as yourself. But did you know the words come from a chapter that also tells farmers to leave grain for the poor?",
+  "story": "The question was a trap, and it was the third one of the day.\n\nFirst the Pharisees and the Herodians asked Jesus whether it was lawful to pay taxes to Caesar. Then the Sadducees came with a puzzle about a woman who married seven brothers. Matthew says that when the multitudes heard his answer to the Sadducees, “they were astonished at his teaching.” Now the Pharisees gathered again. One of them, a lawyer, asked him a question, “testing him”: “Teacher, which is the greatest commandment in the law?”\n\nJesus gave him two. The first was to love the Lord your God with all your heart, with all your soul, and with all your mind. Then he added, “A second likewise is this”.\n\nThe second is not a new teaching. It sits in Leviticus 19, a chapter of very ordinary rules. In the same chapter God tells his people, “You shall leave them for the poor and for the foreigner”, and “You shall not steal”, and “You shall not endanger the life of your neighbor.” Right after a warning against taking vengeance or bearing a grudge, the chapter ends the thought: “you shall love your neighbor as yourself.” Jesus took a sentence from the middle of a list of daily life and set it next to the greatest command of all.",
+  "storyStatus": "scripture",
+  "sources": [
+    {
+      "title": "Shabbat 31: Hillel and the convert (My Jewish Learning)",
+      "url": "https://www.myjewishlearning.com/article/shabbat-31/"
+    },
+    {
+      "title": "Put a Little Love in Your Heart: Rabbi Akiva and Ben Azzai (Aish)",
+      "url": "https://aish.com/put-a-little-love-in-your-heart/"
+    },
+    {
+      "title": "Augustine, On Christian Doctrine, Book I (New Advent)",
+      "url": "https://www.newadvent.org/fathers/12021.htm"
+    }
+  ],
+  "voices": [
+    {
+      "id": "hillel",
+      "name": "Hillel",
+      "about": "a Jewish teacher in a story told in the Talmud, answering a man who asked to learn the whole Torah while standing on one foot",
+      "words": "That which is hateful to you do not do to another. That is the entire Torah, and the rest is interpretation.",
+      "source": {
+        "title": "Shabbat 31: Hillel and the convert (My Jewish Learning)",
+        "url": "https://www.myjewishlearning.com/article/shabbat-31/"
+      }
+    },
+    {
+      "id": "akiva",
+      "name": "Rabbi Akiva",
+      "about": "a Jewish sage, on Leviticus 19:18, as the Aish article reports his words",
+      "words": "This is the great principle of the Torah.",
+      "source": {
+        "title": "Put a Little Love in Your Heart: Rabbi Akiva and Ben Azzai (Aish)",
+        "url": "https://aish.com/put-a-little-love-in-your-heart/"
+      }
+    },
+    {
+      "id": "augustine",
+      "name": "Augustine of Hippo",
+      "about": "bishop in North Africa, in his book On Christian Doctrine, after quoting Matthew 22",
+      "words": "Thus the end of the commandment is love, and that twofold, the love of God and the love of our neighbor.",
+      "source": {
+        "title": "Augustine, On Christian Doctrine, Book I (New Advent)",
+        "url": "https://www.newadvent.org/fathers/12021.htm"
+      }
+    }
+  ],
+  "moment": "Everything in the scene is about testing. Matthew tells us the Pharisees “took counsel how they might entrap him in his talk”, and the lawyer asked his question “testing him.” Jesus does not dodge. He answers with Scripture the lawyer already knew, and he ends with a sentence that explains why he chose two: “The whole law and the prophets depend on these two commandments.”\n\nMark tells the same moment with a different ending. There the scribe agrees with Jesus, saying that to love God and to love one’s neighbor as oneself “is more important than all whole burnt offerings and sacrifices.” Jesus answers him, “You are not far from God’s Kingdom.” In Matthew, the questions stop after this. In both Gospels, the day of questions ends with Jesus asking one of his own.",
+  "around": "In Luke, a lawyer answers a similar question himself by putting the two commands together. Then, “desiring to justify himself,” he asks, “Who is my neighbor?” Jesus replies with the story of a man beaten by robbers, passed by a priest and a Levite, and helped by a Samaritan, and then says, “Go and do likewise.”\n\nThe command was never only about the people who live next door. Leviticus itself says, of a foreigner living in the land, “you shall love him as yourself”.",
+  "after": "The two commands did not stay in Jerusalem. Paul wrote to the Romans, “Owe no one anything, except to love one another; for he who loves his neighbor has fulfilled the law”, and he calls the commandments “summed up in this saying”. To the churches in Galatia he wrote, “For the whole law is fulfilled in one word,” and the word is the verse Jesus quoted.\n\nLuke describes the first believers in Jerusalem as people who “had all things in common”, and they “distributed them to all, according as anyone had need.” The letter of 1 John ties the two commands together tightly: if a man says he loves God and hates his brother, “he is a liar”.\n\nCenturies later the church father Augustine put it in his own way, as his words above show.",
+  "readings": "Readers have long agreed that Jesus is summing up what the Law asks. They differ on how far the word neighbor reaches. In Leviticus the verse speaks of “the children of your people”, yet a few verses later the same chapter extends the same love to the foreigner. Many readers, from Luke’s story onward, take the word to include anyone you meet who has a need. Others stress that in Matthew the second command is “likewise” the first and so rests on it: love for people grows out of love for God.\n\nA second question is the words “as yourself.” Some hear a plain measure: care for the other person as you already care for yourself. Others hear more in it. The verse does not spell it out, and the readings agree that the measure is concrete care.",
+  "argued": "Jewish teachers asked the same question in their own way. A story in the Talmud tells of a man who asked to learn the whole Torah while standing on one foot. Hillel told him: [[hillel]] His saying is worded as what not to do, where Leviticus and Jesus say what to do.\n\nRabbi Akiva named the Leviticus verse itself as a summary of the Law: [[akiva]] His student Ben Azzai, as Aish tells it, answered that Genesis 5:1, about people made in the likeness of God, was an even greater principle, since seeing every person that way is where love begins.\n\nLong afterward, Augustine of Hippo, preaching and teaching in North Africa, read Matthew 22 as two commandments that cover everything. [[augustine]]",
+  "point": "Jesus was asked to rank the commandments. He answered by tying two together: love for God and love for the person in front of you. The second was already in the Law, in Leviticus, beside rules about gleanings and wages, so he did not replace the old words with new ones. He showed where they point.",
+  "lesson": "Love for your neighbor, in this passage, is not a feeling you wait to have. It is a list of ordinary things: leaving grain for the poor, not stealing, not holding a grudge, paying a worker on time. The command lives in the same chapter as those rules.\n\nSo you can start small and near. Who is the neighbor you walk past most days? A coworker, someone in your family, a person who is hard to like. You do not have to settle every hard question about who counts. Luke’s story suggests asking a different question: who needs me right now?\n\nIf you share this faith, the first command is the root of the second, so you can bring both to prayer. If you do not, the verse still names a standard many people across traditions recognize: treat the other person as you would want to be treated.",
+  "echoes": [
+    {
+      "ref": {
+        "book": "galatians",
+        "chapter": 5,
+        "start": 14,
+        "end": 14
+      },
+      "note": "Paul says the whole law “is fulfilled in one word”, and the word is this very command. For him it is the center of the law, not an addition."
+    },
+    {
+      "ref": {
+        "book": "romans",
+        "chapter": 13,
+        "start": 10,
+        "end": 10
+      },
+      "note": "Paul says “Love doesn’t harm a neighbor.” The test of love in this verse is what it does to another person."
+    },
+    {
+      "ref": {
+        "book": "1-john",
+        "chapter": 4,
+        "start": 20,
+        "end": 20
+      },
+      "note": "The letter asks how a man can love “God whom he has not seen” if he does not love “his brother whom he has seen”, joining the two commands again."
+    }
+  ],
+  "basis": [
+    {
+      "book": "matthew",
+      "chapter": 22,
+      "start": 15,
+      "end": 40
+    },
+    {
+      "book": "leviticus",
+      "chapter": 19,
+      "start": 9,
+      "end": 18
+    },
+    {
+      "book": "leviticus",
+      "chapter": 19,
+      "start": 33,
+      "end": 34
+    },
+    {
+      "book": "mark",
+      "chapter": 12,
+      "start": 28,
+      "end": 34
+    },
+    {
+      "book": "luke",
+      "chapter": 10,
+      "start": 25,
+      "end": 37
+    },
+    {
+      "book": "romans",
+      "chapter": 13,
+      "start": 8,
+      "end": 10
+    },
+    {
+      "book": "galatians",
+      "chapter": 5,
+      "start": 14,
+      "end": 14
+    },
+    {
+      "book": "acts",
+      "chapter": 2,
+      "start": 44,
+      "end": 45
+    },
+    {
+      "book": "1-john",
+      "chapter": 4,
+      "start": 20,
+      "end": 21
+    }
+  ]
+}
