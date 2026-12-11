@@ -1,0 +1,181 @@
+{
+  "slug": "matthew-19-26",
+  "review": "ai-unreviewed",
+  "drafted": "ai",
+  "model": "Claude Sonnet 5.5",
+  "written": "2026-12-11",
+  "verse": {
+    "book": "matthew",
+    "chapter": 19,
+    "start": 26,
+    "end": 26
+  },
+  "hook": "You know all things are possible with God. But did you know Jesus said it to stunned disciples, right after a rich man walked away sad?",
+  "story": "A young man runs up to Jesus, kneels, and asks what good thing he must do to have eternal life. Jesus points him to the commandments, and the man answers that he has kept them from his youth. Then Mark adds a line that is easy to miss: “Jesus looking at him loved him”.\n\nWhat Jesus says next is the hardest thing the man has ever been asked: “go, sell what you have, and give to the poor, and you will have treasure in heaven; and come, follow me.” Matthew tells the ending in one short sentence: “he went away sad, for he was one who had great possessions.” Mark says that “his face fell”.\n\nThe disciples watch him go. Jesus turns to them and says that “a rich man will enter into the Kingdom of Heaven with difficulty”, and then makes it plainer still: it is “easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom.”\n\nThe disciples were “exceedingly astonished”. They ask the question that hangs over the whole scene: “Who then can be saved?” Mark records that Jesus answered while looking at them. Then comes the verse: “With men this is impossible, but with God all things are possible.”\n\nThe man who said he had kept the commandments has just walked away. The friends who stayed are left with their question, and with what Jesus says to them.",
+  "storyStatus": "scripture",
+  "sources": [
+    {
+      "title": "Clement of Alexandria, Who is the Rich Man That Shall Be Saved? (Early Christian Writings)",
+      "url": "https://www.earlychristianwritings.com/text/clement-richman.html"
+    },
+    {
+      "title": "John Chrysostom, Homily 63 on the Gospel of Matthew (New Advent)",
+      "url": "https://www.newadvent.org/fathers/200163.htm"
+    },
+    {
+      "title": "Clement of Alexandria in the Catholic Encyclopedia (New Advent)",
+      "url": "https://www.newadvent.org/cathen/04045a.htm"
+    },
+    {
+      "title": "The Origin of the Needle’s Eye Gate Myth: Theophylact or Anselm? (New Testament Studies, Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/origin-of-the-needles-eye-gate-myth-theophylact-or-anselm/51F6B1FD504C36C42D6201F6D87F83C3"
+    },
+    {
+      "title": "Eye of a needle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eye_of_a_needle"
+    }
+  ],
+  "voices": [
+    {
+      "id": "chrysostom-poor",
+      "name": "John Chrysostom",
+      "about": "early church preacher, asking a question in his homily on Matthew 19",
+      "words": "And wherefore are the disciples troubled, being poor, yea, exceedingly poor?",
+      "source": {
+        "title": "John Chrysostom, Homily 63 on the Gospel of Matthew (New Advent)",
+        "url": "https://www.newadvent.org/fathers/200163.htm"
+      }
+    },
+    {
+      "id": "chrysostom-fear",
+      "name": "John Chrysostom",
+      "about": "in the same homily, on how the disciples took the saying",
+      "words": "They were at least in such trembling and fear for the whole world from this declaration, as to need much comfort.",
+      "source": {
+        "title": "John Chrysostom, Homily 63 on the Gospel of Matthew (New Advent)",
+        "url": "https://www.newadvent.org/fathers/200163.htm"
+      }
+    },
+    {
+      "id": "chrysostom-look",
+      "name": "John Chrysostom",
+      "about": "in the same homily, on the look Jesus gave them",
+      "words": "For with a mild and meek look, having soothed their shuddering mind, and having put an end to their distress",
+      "source": {
+        "title": "John Chrysostom, Homily 63 on the Gospel of Matthew (New Advent)",
+        "url": "https://www.newadvent.org/fathers/200163.htm"
+      }
+    },
+    {
+      "id": "clement",
+      "name": "Clement of Alexandria",
+      "about": "head of the catechetical school of Alexandria, who died about 215, in his tract on this passage",
+      "words": "the Saviour by no means has excluded the rich on account of wealth itself",
+      "source": {
+        "title": "Clement of Alexandria, Who is the Rich Man That Shall Be Saved? (Early Christian Writings)",
+        "url": "https://www.earlychristianwritings.com/text/clement-richman.html"
+      }
+    }
+  ],
+  "moment": "The verse is a reply to fear. Mark says the disciples “were amazed” at the first saying about riches, and then “exceedingly astonished” at the camel. Nothing in the text says why the question “Who then can be saved?” came out of them, only that it did.\n\nJesus does not soften the difficulty, and he does not withdraw it. He lets it stand and then points past it. Both Mark and Luke keep the same answer in slightly different words: in Mark, “for all things are possible with God”; in Luke, “The things which are impossible with men are possible with God.”\n\nThen Peter speaks up: “Behold, we have left everything and followed you. What then will we have?” Jesus answers him with a promise about those who have left things behind for his sake, and ends with the sentence “many will be last who are first, and first who are last.”",
+  "around": "The scene begins with a different kind of arrival. Just before it, in Matthew 19:13-15, little children are brought to Jesus, the disciples rebuke those who bring them, and Jesus says, “the Kingdom of Heaven belongs to ones like these.” Then a man with great possessions arrives and walks away. The two scenes sit side by side: those who come with nothing to hold, and one who went away sad with his great possessions.\n\nMark adds that Jesus said to the disciples, “Children, how hard it is for those who trust in riches to enter into God’s Kingdom!” In Mark the problem is named as trust in riches, not riches as such.",
+  "after": "Peter’s question came right away, and Jesus answered it in the same breath. Then the Gospels move on. They do not say what became of the man who went away sad.\n\nWhat they do show, later, is people letting go of possessions. Luke tells of Zacchaeus, a rich man who stood up and said, “half of my goods I give to the poor”, and Jesus answered, “Today, salvation has come to this house”. In the first days of the church in Jerusalem, Acts says that those who believed “had all things in common” and that anyone who was “owners of lands or houses” sold them and laid the proceeds at the apostles’ feet. One of them was a Levite from Cyprus whom the apostles called “Son of Encouragement”: “having a field, sold it and brought the money”. The same chapter says, “neither was there among them any who lacked”.\n\nThe saying also kept being preached. Clement of Alexandria, who died about 215, wrote an entire tract on this story. Chrysostom preached on it in his homilies on Matthew. The needle’s eye gate that some sermons describe is a later story: the earliest mention that the 2022 journal note could find is a gloss attributed to Anselm of Canterbury, who lived from 1033 to 1109.",
+  "readings": "Three readings of the camel and the needle have been told for centuries.\n\nThe first hears a deliberate exaggeration, an impossible picture to make an impossible point. Jewish teachers used a similar image with an elephant. The Talmud, in Berakhot 55b, says that people are not shown an elephant going through the eye of a needle in a dream, because it is not something that happens.\n\nThe second reading says that the eye of the needle was a small gate in Jerusalem, one a camel could squeeze through only if it stooped and was unloaded. The journal note says this theory became popular in the nineteenth century, and the sources used here do not support it. The Wikipedia article on the saying notes that there is no evidence for such a gate, and a 2022 note in New Testament Studies says the earliest mention it could find is a gloss attributed to Anselm of Canterbury, who lived from 1033 to 1109, about a thousand years after Jesus.\n\nThe third reading says the Greek word for camel was a scribe’s slip for a similar Greek word meaning rope. Cyril of Alexandria proposed it. The Wikipedia article reports that a standard dictionary of the New Testament calls this swap an error.",
+  "argued": "Early preachers did not read the passage as a verdict against wealth itself. Clement of Alexandria, who died about 215 and wrote a whole tract on the story, wrote: [[clement]]\n\nJohn Chrysostom, in his homily on Matthew 19, stopped on the disciples. He asked a question that a modern reader might skip: [[chrysostom-poor]] His answer was that the words had frightened them for everyone: [[chrysostom-fear]] He also noticed the way the Gospel says Jesus looked at them: [[chrysostom-look]]",
+  "point": "The sentence holds two things at once: the hard truth that nobody can reach God by their own strength, and the open door that God can do what people cannot. The disciples’ question gets an answer, and the answer is not a list of conditions but a pointing to God.",
+  "lesson": "If you have read this passage as a verdict on you, whether you have much or little, notice what Jesus actually does. He looks at a man with love before he asks him anything hard. He lets his friends be astonished, and he does not scold them for it. And when they ask who can be saved, he does not give them a to-do list.\n\nYou may have your own thing that is hard to let go of. It may be money, but it may also be a reputation, a plan, or the belief that you have to be good enough first. This verse does not tell you to pretend that is easy. It tells you that the final word is not what you can manage but what God can do.\n\nA good next step might be small: read Matthew 19 slowly once, then pray an honest sentence about what is hardest to hand over. If you do not share this faith, the scene still leaves a question worth sitting with: what would be hardest for you to hand over?",
+  "echoes": [
+    {
+      "ref": {
+        "book": "genesis",
+        "chapter": 18,
+        "start": 14,
+        "end": 14
+      },
+      "note": "Sarah laughs at the promise of a child in old age, and the LORD asks, “Is anything too hard for the LORD?” It is the same claim as Jesus makes, for a different kind of impossible."
+    },
+    {
+      "ref": {
+        "book": "jeremiah",
+        "chapter": 32,
+        "start": 17,
+        "end": 17
+      },
+      "note": "Jeremiah prays while Jerusalem is besieged: “There is nothing too hard for you.” He says it as a person with every reason to doubt."
+    },
+    {
+      "ref": {
+        "book": "luke",
+        "chapter": 19,
+        "start": 8,
+        "end": 9
+      },
+      "note": "Zacchaeus, a rich man, says “half of my goods I give to the poor”, and Jesus says that “salvation has come to this house”. Here a rich man does let go."
+    },
+    {
+      "ref": {
+        "book": "1-timothy",
+        "chapter": 6,
+        "start": 17,
+        "end": 18
+      },
+      "note": "A later letter does not tell the rich to be ashamed. It tells them not to be “arrogant” and to be “rich in good works”, with their hope set on God."
+    }
+  ],
+  "basis": [
+    {
+      "book": "matthew",
+      "chapter": 19,
+      "start": 13,
+      "end": 14
+    },
+    {
+      "book": "matthew",
+      "chapter": 19,
+      "start": 21,
+      "end": 25
+    },
+    {
+      "book": "matthew",
+      "chapter": 19,
+      "start": 27,
+      "end": 30
+    },
+    {
+      "book": "mark",
+      "chapter": 10,
+      "start": 17,
+      "end": 17
+    },
+    {
+      "book": "mark",
+      "chapter": 10,
+      "start": 21,
+      "end": 29
+    },
+    {
+      "book": "luke",
+      "chapter": 18,
+      "start": 26,
+      "end": 27
+    },
+    {
+      "book": "luke",
+      "chapter": 19,
+      "start": 8,
+      "end": 9
+    },
+    {
+      "book": "acts",
+      "chapter": 2,
+      "start": 44,
+      "end": 45
+    },
+    {
+      "book": "acts",
+      "chapter": 4,
+      "start": 32,
+      "end": 37
+    }
+  ]
+}
