@@ -1,0 +1,153 @@
+{
+  "slug": "luke-6-31",
+  "review": "ai-unreviewed",
+  "drafted": "ai",
+  "model": "Claude Sonnet 5.5",
+  "written": "2026-12-12",
+  "verse": {
+    "book": "luke",
+    "chapter": 6,
+    "start": 31,
+    "end": 31
+  },
+  "hook": "You know the Golden Rule. But did you know that in Luke it stands in the middle of a command to love your enemies?",
+  "story": "Luke 6 begins with a morning of anger. On a Sabbath Jesus heals a man with a withered hand, and the scribes and Pharisees who were watching him “were filled with rage”. Then Jesus goes out to the mountain, and “he continued all night in prayer to God.” When it was day he chose twelve and named them apostles.\n\nHe comes down with them to “a level place”, where a great number of people from Judea, Jerusalem and the coast of Tyre and Sidon have gathered. They had come to hear him and to be healed, and “All the multitude sought to touch him”. Then Jesus lifts his eyes to his disciples and begins to speak.\n\nWhat he says is not gentle. He blesses the poor and warns the rich. And then he turns to “you who hear”: “love your enemies, do good to those who hate you, bless those who curse you, and pray for those who mistreat you.” A blow to the cheek, a stolen cloak, someone who asks: each time the answer is to give more.\n\nAnd right there, in the middle, he says the sentence most people know by heart: “As you would like people to do to you, do exactly so to them.”\n\nRead in its place, the sentence is not a bargain. The next lines take the bargain apart: “If you love those who love you, what credit is that to you? For even sinners love those who love them.” The measure is not how people have treated you. The measure is what you would want if you were the one in need. Jesus ends the passage by pointing to God: “Therefore be merciful, even as your Father is also merciful.”",
+  "storyStatus": "scripture",
+  "sources": [
+    {
+      "title": "Wikipedia: Golden Rule",
+      "url": "https://en.wikipedia.org/wiki/Golden_Rule"
+    },
+    {
+      "title": "Bart Ehrman, Is it Possible Jesus Didn't Teach the Golden Rule? (The Bart Ehrman Blog)",
+      "url": "https://ehrmanblog.org/is-it-possible-jesus-didnt-teach-the-golden-rule/"
+    },
+    {
+      "title": "Golden Rule (Encyclopedia.com)",
+      "url": "https://www.encyclopedia.com/philosophy-and-religion/christianity/christianity-general/golden-rule"
+    },
+    {
+      "title": "The Didache, Roberts translation (Early Christian Writings)",
+      "url": "https://www.earlychristianwritings.com/text/didache-roberts.html"
+    },
+    {
+      "title": "The Golden Rule (Seven Pillars Institute)",
+      "url": "https://sevenpillarsinstitute.org/glossary/golden-rule-the/"
+    }
+  ],
+  "voices": [
+    {
+      "id": "hillel",
+      "name": "Hillel",
+      "about": "Jewish teacher, in the Babylonian Talmud, Shabbat 31a",
+      "words": "What is hateful to you, do not do to your fellow: this is the whole Torah; the rest is the explanation; go and learn.",
+      "source": {
+        "title": "Wikipedia: Golden Rule",
+        "url": "https://en.wikipedia.org/wiki/Golden_Rule"
+      }
+    },
+    {
+      "id": "confucius",
+      "name": "Confucius",
+      "about": "Chinese teacher, in the Analects",
+      "words": "What you do not wish for yourself, do not do to others.",
+      "source": {
+        "title": "Wikipedia: Golden Rule",
+        "url": "https://en.wikipedia.org/wiki/Golden_Rule"
+      }
+    },
+    {
+      "id": "ehrman",
+      "name": "Bart Ehrman",
+      "about": "New Testament scholar, on his blog",
+      "words": "Jesus, in short, was not the only teacher of his day who taught the Golden Rule",
+      "source": {
+        "title": "Bart Ehrman, Is it Possible Jesus Didn't Teach the Golden Rule? (The Bart Ehrman Blog)",
+        "url": "https://ehrmanblog.org/is-it-possible-jesus-didnt-teach-the-golden-rule/"
+      }
+    }
+  ],
+  "moment": "Luke names the setting in careful steps: a night of prayer, then the choosing of the twelve, then the descent to the level place. The people at the foot of the mountain were from many places, and Luke says they were sick, and some were troubled by unclean spirits. This is the crowd that hears the rule.",
+  "around": "The idea was not new, and Jesus’ listeners may have heard something like it before. A story in the Talmud (Shabbat 31a) tells of a man who asked Hillel to teach him the whole Torah while he stood on one leg. Hillel’s answer is among the best known forms of the rule. Writings from China and Greece have their own versions: Confucius is quoted as saying, in the Analects, what a person does not wish for himself he should not do to others, and the Greek teacher Isocrates wrote of not doing to others what angers you when they do it to you.\n\nMany of these older sayings are put in the negative: do not do what you would hate. Luke’s sentence is put as something to do. It asks you to look for what you would like to receive, and then to go and give it. This check does not try to settle how much that difference matters.",
+  "after": "Luke does not tell us what the crowd did with the rule that day. The later pages of the Bible show it travelling. Paul wrote to the churches of Galatia that the whole law is fulfilled in one word, love of neighbor, and to Rome that “Love doesn’t harm a neighbor.” Neither letter quotes Luke 6:31, but both put the same weight on love for a neighbor.\n\nAn early Christian teaching manual called the Didache also carried the rule, in the negative form: do not do to another what you would not want done to you. In the same chapter it says to love those who hate you. Encyclopedia.com notes that early church writers sometimes recast the Gospel saying in negative form. Whether Jesus’ wording or Hillel’s shaped them more is not something these pages tell us.\n\nThe name came much later. The saying began to be called the Golden Rule in English in the early 1600s, by Anglican preachers and writers. Since then philosophers have kept arguing about how far it can bear weight.",
+  "readings": "Readers take this verse in more than one way, and the ways sit side by side.\n\nSome hear it first as a practical rule of thumb: ask yourself how you would want to be treated, and act on the answer. The Seven Pillars Institute says it is a reasonable rule for people who can tell good wants from bad ones, but not an adequate basis for moral theory, since it cannot tell the good ways a person might want to be treated from the bad.\n\nOthers point to the setting in Luke. Here the rule is not a stand-alone motto. It comes inside the call to love enemies and to lend “expecting nothing back”, and it leads into mercy like the Father’s. On that reading the rule asks for more than fairness.\n\nA historian’s reading, Bart Ehrman’s, adds that the saying comes to Matthew and Luke from a common source, so the two Gospels do not count as two independent witnesses. He still thinks Jesus said it.",
+  "argued": "Teachers before Jesus said something close. In the Talmud, Hillel is asked to sum up the Torah: [[hillel]] The Analects of Confucius say, in the Wikipedia article’s translation: [[confucius]]\n\nThe New Testament scholar Bart Ehrman, who is not a believer, lists several of these and then says: [[ehrman]]\n\nWhat stands out in Luke is where the rule sits. In Luke it is planted among enemies, not among friends.",
+  "point": "The Golden Rule was not Jesus’ invention, and Luke does not claim it was. What Luke gives us is where Jesus puts it: between loving enemies and being merciful as God is merciful. In that place it is not a rule for trading favors but a rule for people who can give with nothing coming back.",
+  "lesson": "Most of us know this verse so well that we stop hearing it. Try hearing it the way Luke sets it down: inside a call to love people who do not love you back.\n\nThat makes it a test with a door in it. Think of one person this week who has done you no favors: a coworker who takes the credit, a relative who forgets you, a stranger on the road. Ask the question the verse asks. If you were in their place, what would you want someone to do for you? Then do one small thing like that, expecting nothing.\n\nYou do not have to feel warm first. Jesus asks about what you do, and the closing line of the passage points to God’s mercy as the pattern. If you pray, you can ask for help to be merciful, as your Father is merciful. And if you do not share this faith, the verse still hands you a plain question you can ask anyone you meet.",
+  "echoes": [
+    {
+      "ref": {
+        "book": "matthew",
+        "chapter": 7,
+        "start": 12,
+        "end": 12
+      },
+      "note": "Matthew has nearly the same saying near the end of the Sermon on the Mount: “whatever you desire for men to do to you, you shall also do to them”, and calls it “the law and the prophets”."
+    },
+    {
+      "ref": {
+        "book": "leviticus",
+        "chapter": 19,
+        "start": 18,
+        "end": 18
+      },
+      "note": "Long before the Gospels the law said “you shall love your neighbor as yourself.” Luke sets the same measure among enemies, not only among friends."
+    },
+    {
+      "ref": {
+        "book": "luke",
+        "chapter": 10,
+        "start": 36,
+        "end": 37
+      },
+      "note": "After the story of the Samaritan Jesus asks who was a neighbor, and the answer is “He who showed mercy on him.” Then he says, “Go and do likewise.” Luke puts the rule into a story."
+    },
+    {
+      "ref": {
+        "book": "philippians",
+        "chapter": 2,
+        "start": 4,
+        "end": 4
+      },
+      "note": "Paul asks for the same turn outward: “each of you not just looking to his own things, but each of you also to the things of others.”"
+    }
+  ],
+  "basis": [
+    {
+      "book": "luke",
+      "chapter": 6,
+      "start": 6,
+      "end": 13
+    },
+    {
+      "book": "luke",
+      "chapter": 6,
+      "start": 17,
+      "end": 36
+    },
+    {
+      "book": "luke",
+      "chapter": 6,
+      "start": 11,
+      "end": 11
+    },
+    {
+      "book": "matthew",
+      "chapter": 7,
+      "start": 12,
+      "end": 12
+    },
+    {
+      "book": "galatians",
+      "chapter": 5,
+      "start": 14,
+      "end": 14
+    },
+    {
+      "book": "romans",
+      "chapter": 13,
+      "start": 10,
+      "end": 10
+    }
+  ]
+}
